@@ -43,9 +43,9 @@ aws-config   = { version = "1", default-features = false, features = ["behavior-
 
 # catalog-jdbc optional deps. Keep the SQLite driver separate from SQLx so its
 # bundled SQLite can be updated independently of SQLx's release cadence.
-sqlx-core = { version = "0.8", default-features = false, features = ["any", "_rt-tokio", "_tls-rustls-ring-webpki"], optional = true }
-sqlx-postgres = { version = "0.8", default-features = false, features = ["any"], optional = true }
-sqlx-mysql = { version = "0.8", default-features = false, features = ["any"], optional = true }
+sqlx-core = { version = "0.9.1", default-features = false, features = ["any", "_rt-tokio", "_tls-rustls-ring-webpki"], optional = true }
+sqlx-postgres = { version = "0.9.1", default-features = false, features = ["any"], optional = true }
+sqlx-mysql = { version = "0.9.1", default-features = false, features = ["any", "rsa"], optional = true }
 rusqlite = { version = "0.41", features = ["bundled"], optional = true }
 percent-encoding = { version = "2", optional = true }
 
