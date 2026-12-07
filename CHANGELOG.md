@@ -9,6 +9,8 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.1.25] — 2026-12-07
+
 ### Changed
 
 - Publish the Python SDK automatically with each core release and validate its matching core tag, package version, documentation and distributions.
@@ -16,6 +18,8 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Publish core releases only from prepared `vX.Y.Z` tags; merges to `main` no longer increment or publish versions automatically.
 
 ### Security
+
+- Upgrade the JDBC SQLx drivers to 0.9.1 and RSA to 0.10.0 to fix GHSA-c38w-74pg-36hr (Marvin attack), preserving MySQL RSA authentication and removing the obsolete audit exception.
 
 - Upgrade Gradle build and dependency-submission workflows and demo images to 8.14.4 to fix GHSA-mqwm-5m85-gmcv and GHSA-w78c-w6vf-rw82.
 - Upgrade Arrow/Parquet to 60.2.0 to fix RUSTSEC-2026-0595 (plaintext Bloom filters in encrypted Parquet files).

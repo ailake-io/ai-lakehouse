@@ -58,9 +58,6 @@ ignore = [
     # humantime — transitive through object_store; RustSec reports no fixed version.
     { id = "RUSTSEC-2026-0542", reason = "humantime is unmaintained, transitive via object_store; no fixed upgrade is available" },
 
-    # rsa — Marvin timing attack, via sqlx-mysql; no fix available upstream
-    { id = "RUSTSEC-2023-0071", reason = "rsa Marvin attack, transitive via sqlx-mysql; no upstream fix available" },
-
     # quick-xml 0.36.2 — via object_store's S3/GCS XML parsing; fix requires quick-xml >=0.41.0,
     # but object_store's latest release (0.14.0) only pins quick-xml ^0.40.1. No object_store
     # release satisfies the fix yet. AI-Lake doesn't parse untrusted XML directly — these
