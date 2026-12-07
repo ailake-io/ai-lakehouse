@@ -9,6 +9,8 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.1.25] — 2026-12-07
+
 ### Changed
 
 - Publish the Python SDK automatically with each core release and validate its matching core tag, package version, documentation and distributions.
