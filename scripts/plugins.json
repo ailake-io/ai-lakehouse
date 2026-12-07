@@ -490,6 +490,13 @@
       "replacement": "\\g<1>{version}",
       "version_pattern": "ailake --version\\s*# ailake ([0-9]+\\.[0-9]+\\.[0-9]+)",
       "multiple": true
+    },
+    {
+      "file": "README.pt-BR.md",
+      "pattern": "(ailake-(?:core|query|store)\\s*=\\s*\")[0-9]+\\.[0-9]+\\.[0-9]+",
+      "replacement": "\\g<1>{version}",
+      "version_pattern": "ailake-(?:core|query|store)\\s*=\\s*\"([0-9]+\\.[0-9]+\\.[0-9]+)",
+      "multiple": true
     }
   ]
 }
