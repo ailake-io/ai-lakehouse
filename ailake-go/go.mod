@@ -1,6 +1,6 @@
 module github.com/ThiagoLange/iceberg-ai-deltalakehouse/ailake-go
 
-go 1.24.9
+go 1.25
 
 require (
 	github.com/RoaringBitmap/roaring v1.9.4
@@ -13,7 +13,7 @@ require (
 	github.com/bits-and-blooms/bitset v1.12.0 // indirect
 	github.com/golang/snappy v0.0.4 // indirect
 	github.com/google/uuid v1.6.0 // indirect
-	github.com/klauspost/compress v1.18.7 // indirect
+	github.com/klauspost/compress v1.21.0 // indirect
 	github.com/mschoch/smat v0.2.0 // indirect
 	github.com/parquet-go/bitpack v1.0.0 // indirect
 	github.com/parquet-go/jsonlite v1.0.0 // indirect

@@ -9,6 +9,11 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Security
+
+- Upgrade `github.com/klauspost/compress` in `ailake-go` from `v1.18.7` to `v1.21.0` (requiring Go 1.25+) to fix GHSA-fpmh-frq8-7rj8 / CVE-2026-116591 (zstd two-block frame decoder panic).
+- Update `serde`, `serde_core`, and `serde_derive` from yanked `1.0.229` to `1.0.230` in `Cargo.lock` and `fuzz/Cargo.lock` to restore `cargo audit --deny warnings`.
+
 ## [0.1.25] — 2026-12-07
 
 ### Changed

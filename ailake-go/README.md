@@ -10,7 +10,7 @@ Zero CGO. Pure Go. Works on any platform where Go runs.
 go get github.com/ThiagoLange/ai-lakehouse/ailake-go
 ```
 
-Requires Go 1.22+.
+Requires Go 1.25+.
 
 ## Quick start
 
