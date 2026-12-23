@@ -14,7 +14,7 @@ registradas em `scripts/plugins.json` junto com os manifests.
 | Airbyte destination | [airbyte-v0.1.16](https://github.com/ailake-io/ai-lakehouse/releases/tag/airbyte-v0.1.16) | `airbyte_destination_ailake-0.1.16-py3-none-any.whl`, `airbyte_destination_ailake-0.1.16.tar.gz` |
 | DuckDB extension | [duckdb-v0.1.17](https://github.com/ailake-io/ai-lakehouse/releases/tag/duckdb-v0.1.17) | `ailake-duckdb-v1.5.6.duckdb_extension`, `ailake-duckdb-v2.0.0.duckdb_extension` |
 | C++ SDK | [cpp-v0.1.16](https://github.com/ailake-io/ai-lakehouse/releases/tag/cpp-v0.1.16) | `ailake-cpp-0.1.16-source.tar.gz` |
-| Go SDK | [ailake-go/v0.1.18](https://github.com/ailake-io/ai-lakehouse/releases/tag/ailake-go/v0.1.18) | `ailake-go-0.1.18-source.tar.gz` |
+| Go SDK | [ailake-go/v0.1.19](https://github.com/ailake-io/ai-lakehouse/releases/tag/ailake-go/v0.1.19) | `ailake-go-0.1.19-source.tar.gz` |
 | Python SDK | Acompanha a versão do core | PyPI: `ailake`; wheels Linux/macOS/Windows e sdist |
 | Kof integration | [kof-v0.1.1](https://github.com/ailake-io/ai-lakehouse/releases/tag/kof-v0.1.1) | `ai-lake-kof-0.1.1-source.tar.gz` |
 
